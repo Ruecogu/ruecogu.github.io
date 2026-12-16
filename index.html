@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rueco · Zhaoqing Wang | Independent Researcher</title>
+<meta name="description" content="Zhaoqing Wang (Rueco), independent researcher in learning theory, online learning and partial feedback. Preprints and Lean 4 proofs.">
+<link rel="canonical" href="https://ruecogu.github.io/">
+<link rel="icon" href="leaf.svg" type="image/svg+xml">
+<style>
+:root{--paper:#faf9f4;--ink:#173932;--accent:#a64523;--muted:#52625c;--rule:#cccec3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,sans-serif}
+main,header,footer{width:min(1040px,88%);margin:auto}
+header,nav,footer,.logo,.links{display:flex;align-items:center}
+header,footer{justify-content:space-between;border-bottom:1px solid var(--rule);padding:24px 0}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:5px}
+a:hover{color:var(--accent);text-decoration:underline}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+.logo,h1,h2,h3,.bio{font-family:Georgia,'Times New Roman',serif;font-weight:400}
+.logo{font-size:25px;gap:9px;letter-spacing:-.6px}
+nav{gap:32px;font-size:15px}
+nav a,.logo{text-decoration:none}
+.hero{display:grid;grid-template-columns:1.28fr 1fr;align-items:center;gap:5%;padding:70px 0 76px}
+h1{font-size:clamp(78px,9vw,120px);letter-spacing:-.06em;line-height:1;margin:0 0 12px -.035em}
+.name{color:var(--accent);font-size:17px;font-weight:500}
+.bio{font-size:clamp(21px,2vw,25px);line-height:1.48;letter-spacing:-.015em;margin:27px 0 23px}
+#contact{font-size:16px}
+figure{margin:0}
+figure svg{display:block;width:100%;height:auto}
+figcaption,.meta,footer{font:13px/1.6 ui-monospace,Consolas,monospace;color:var(--muted)}
+figcaption{text-align:center;margin-top:13px}
+#research{display:grid;grid-template-columns:26% 1fr;padding:42px 0 66px;border-top:1px solid var(--ink)}
+h2{font-size:36px;letter-spacing:-.035em;line-height:1.1;margin:0}
+h3{margin:10px 0 14px;font-size:clamp(29px,3vw,38px);line-height:1.16;letter-spacing:-.025em;text-wrap:balance}
+article{max-width:715px}
+.meta{color:var(--accent);letter-spacing:.1em;text-transform:uppercase}
+article p{margin:12px 0;color:var(--muted)}
+.links{flex-wrap:wrap;gap:14px 26px;font-size:16px;margin-top:24px;color:var(--accent);font-weight:500}
+footer{border:0;border-top:1px solid var(--rule);padding-bottom:36px}
+@media(max-width:760px){.hero,#research{display:block}.hero{padding:44px 0 34px}figure{max-width:345px;margin:30px auto 0}h2{margin-bottom:28px}nav{gap:17px;font-size:14px}header{padding:17px 0}.logo{font-size:22px}#research{padding:32px 0 44px}.name{font-size:15px}.bio{margin:21px 0 16px}}
+@media(max-width:390px){nav{gap:12px}.logo img{display:none}.links{gap:12px 17px}}
+</style>
+</head>
+<body id="top">
+<header>
+<a class="logo" href="#top"><img src="leaf.svg" width="30" height="30" alt="">Rueco</a>
+<nav aria-label="Main"><a href="#research">Research</a><a href="mailto:ruecogu@gmail.com">Email</a><a href="https://github.com/Ruecogu">GitHub ↗</a></nav>
+</header>
+<main>
+<section class="hero" aria-labelledby="name">
+<div>
+<h1 id="name">Rueco</h1>
+<div class="name">Zhaoqing Wang · Independent Researcher</div>
+<p class="bio">I study how algorithms learn when their choices determine what they get to observe. My interests include online learning, partial feedback and formal proofs in Lean 4.</p>
+<a id="contact" href="mailto:ruecogu@gmail.com">ruecogu@gmail.com</a>
+</div>
+<figure>
+<svg viewBox="0 0 440 288" role="img" aria-label="A binary decision tree with one path highlighted in rust from the root to a leaf.">
+<defs>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="10" cy="4" r=".85" fill="#c5cbbf"/></pattern>
+<g id="pair" fill="none" stroke="currentColor" stroke-width="1.6">
+<path d="M0 0l-25 -47M0 0l25 -47"/>
+<circle r="4.6" fill="#faf9f4"/>
+<use href="#bud" transform="translate(-25 -47) rotate(-28)"/>
+<use href="#bud" transform="translate(25 -47) rotate(28)"/>
+</g>
+<g id="bud" stroke="none"><path d="M0 2Q-14 -11 0 -29Q14 -11 0 2" fill="currentColor"/><path d="M0 2V-19" stroke="#faf9f4" stroke-width="1"/></g>
+<g id="fork"><path d="M-51 -55L0 0 51 -55" stroke="currentColor" fill="none" stroke-width="1.6"/><use href="#pair" x="-51" y="-55"/><use href="#pair" x="51" y="-55"/><circle r="5" fill="#faf9f4" stroke="currentColor" stroke-width="1.6"/></g>
+</defs>
+<rect x="3" y="1" width="434" height="278" fill="url(#dots)"/>
+<g color="#245a4a">
+<path d="M220 260V218L116 151M220 218L324 151" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<use href="#fork" x="116" y="151"/><use href="#fork" x="324" y="151"/>
+</g>
+<g color="#ad4622" fill="currentColor">
+<path d="M220 218L324 151 273 96 298 49" fill="none" stroke="currentColor" stroke-width="3"/>
+<circle cx="220" cy="218" r="6"/><circle cx="324" cy="151" r="6"/><circle cx="273" cy="96" r="5.5"/>
+<use href="#bud" transform="translate(298 49) rotate(28) scale(1.25)"/>
+</g>
+<g font-family="Georgia,serif" font-size="17" font-style="italic" fill="#a64523"><text x="279" y="200">1</text><text x="304" y="118">0</text><text x="294" y="83">1</text></g>
+</svg>
+<figcaption>One path through a decision tree</figcaption>
+</figure>
+</section>
+<section id="research" aria-labelledby="work">
+<h2 id="work">Research</h2>
+<article>
+<div class="meta">Preprint · 2026</div>
+<h3>Leaf Testing: A Logarithmic Gap in Apple Tasting at Fixed Littlestone Dimension</h3>
+<div>Zhaoqing Wang (Rueco)</div>
+<p>In apple tasting, only one of two predictions reveals the true label. I give a single class of finite Littlestone dimension for which randomized agnostic minimax regret grows as √(T log T). The lower bound persists even when the learner sees all inputs in advance and chooses their order.</p>
+<div class="links"><a href="https://zenodo.org/records/25238900/files/Rueco-Leaf-Testing.pdf">Paper (PDF)</a><a href="https://doi.org/10.5281/zenodo.25238900">DOI</a><a href="https://github.com/Ruecogu/leaf-testing">Lean 4 proofs ↗</a></div>
+</article>
+</section>
+</main>
+<footer><span>Zhaoqing Wang · Rueco</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
