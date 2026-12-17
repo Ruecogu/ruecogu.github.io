@@ -30,7 +30,9 @@ figure{margin:0}
 figure svg{display:block;width:100%;height:auto}
 figcaption,.meta,footer{font:13px/1.6 ui-monospace,Consolas,monospace;color:var(--muted)}
 figcaption{text-align:center;margin-top:13px}
-#research{display:grid;grid-template-columns:26% 1fr;padding:42px 0 66px;border-top:1px solid var(--ink)}
+#research,#about{display:grid;grid-template-columns:26% 1fr;padding:42px 0 60px;border-top:1px solid var(--ink)}
+#about p:first-child{margin-top:0}
+#about p:last-child{margin-bottom:0}
 h2{font-size:36px;letter-spacing:-.035em;line-height:1.1;margin:0}
 h3{margin:10px 0 14px;font-size:clamp(29px,3vw,38px);line-height:1.16;letter-spacing:-.025em;text-wrap:balance}
 article{max-width:715px}
@@ -38,14 +40,15 @@ article{max-width:715px}
 article p{margin:12px 0;color:var(--muted)}
 .links{flex-wrap:wrap;gap:14px 26px;font-size:16px;margin-top:24px;color:var(--accent);font-weight:500}
 footer{border:0;border-top:1px solid var(--rule);padding-bottom:36px}
-@media(max-width:760px){.hero,#research{display:block}.hero{padding:44px 0 34px}figure{max-width:345px;margin:30px auto 0}h2{margin-bottom:28px}nav{gap:17px;font-size:14px}header{padding:17px 0}.logo{font-size:22px}#research{padding:32px 0 44px}.name{font-size:15px}.bio{margin:21px 0 16px}}
+@media(max-width:760px){.hero,#research,#about{display:block}.hero{padding:44px 0 34px}figure{max-width:345px;margin:30px auto 0}h2{margin-bottom:28px}nav{gap:17px;font-size:14px}header{padding:17px 0}.logo{font-size:22px}#research,#about{padding:32px 0 44px}.name{font-size:15px}.bio{margin:21px 0 16px}}
+@media(max-width:460px){header{flex-wrap:wrap;gap:12px}nav{width:100%;justify-content:space-between}}
 @media(max-width:390px){nav{gap:12px}.logo img{display:none}.links{gap:12px 17px}}
 </style>
 </head>
 <body id="top">
 <header>
 <a class="logo" href="#top"><img src="leaf.svg" width="30" height="30" alt="">Rueco</a>
-<nav aria-label="Main"><a href="#research">Research</a><a href="mailto:ruecogu@gmail.com">Email</a><a href="https://github.com/Ruecogu">GitHub ↗</a></nav>
+<nav aria-label="Main"><a href="#research">Research</a><a href="#about">About</a><a href="mailto:ruecogu@gmail.com">Email</a><a href="https://github.com/Ruecogu">GitHub ↗</a></nav>
 </header>
 <main>
 <section class="hero" aria-labelledby="name">
@@ -91,6 +94,14 @@ footer{border:0;border-top:1px solid var(--rule);padding-bottom:36px}
 <div>Rueco</div>
 <p>In apple tasting, only one of two predictions reveals the true label. I give a single class of finite Littlestone dimension for which randomized agnostic minimax regret grows as √(T log T). The lower bound persists even when the learner sees all inputs in advance and chooses their order.</p>
 <div class="links"><a href="https://zenodo.org/records/25238900/files/Rueco-Leaf-Testing.pdf">Paper (PDF)</a><a href="https://doi.org/10.5281/zenodo.25238900">DOI</a><a href="https://github.com/Ruecogu/leaf-testing">Lean 4 proofs ↗</a></div>
+</article>
+</section>
+<section id="about" aria-labelledby="background">
+<h2 id="background">About</h2>
+<article>
+<p>I work independently on learning theory. My interest in partial feedback began with a question prompted by early stopping experiments. If a run ends early, how can we tell whether continuing would have changed the outcome?</p>
+<p>That question led me to apple tasting, where a learner’s prediction determines whether it sees the correct answer. In <em>Leaf Testing</em>, I found myself asking exactly when a decision is made. Once the learner has chosen the last marked position needed for a successful path, the label it is about to see can no longer affect that choice. That is where the proof stops the path.</p>
+<p>I used generative AI extensively to develop and check arguments. To make the proofs easier to inspect, I also worked with AI tools to formalize the results in Lean 4. The <a href="https://github.com/Ruecogu/leaf-testing/blob/v1.0.0/docs/reproducibility.md">reproduction guide</a> explains how to run the checks.</p>
 </article>
 </section>
 </main>
