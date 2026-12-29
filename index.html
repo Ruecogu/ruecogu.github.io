@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rueco | Independent Researcher</title>
-<meta name="description" content="Rueco, independent researcher in learning theory, online learning and partial feedback. Preprints and Lean 4 proofs.">
+<meta name="description" content="Mathematical preprints by Rueco, independent researcher. Read papers, find DOI records and explore source files, computational certificates and Lean 4 proofs.">
 <link rel="canonical" href="https://ruecogu.github.io/">
 <link rel="icon" href="leaf.svg" type="image/svg+xml">
 <style>
@@ -43,19 +43,45 @@ footer{border:0;border-top:1px solid var(--rule);padding-bottom:36px}
 @media(max-width:760px){.hero,#research,#about{display:block}.hero{padding:44px 0 34px}figure{max-width:345px;margin:30px auto 0}h2{margin-bottom:28px}nav{gap:17px;font-size:14px}header{padding:17px 0}.logo{font-size:22px}#research,#about{padding:32px 0 44px}.name{font-size:15px}.bio{margin:21px 0 16px}}
 @media(max-width:460px){header{flex-wrap:wrap;gap:12px}nav{width:100%;justify-content:space-between}}
 @media(max-width:390px){nav{gap:12px}.logo img{display:none}.links{gap:12px 17px}}
+
+#papers{display:grid;grid-template-columns:26% minmax(0,1fr);border-top:1px solid var(--ink);padding:42px 0 58px}
+section[id]{scroll-margin-top:18px}
+.contents{align-self:start;position:sticky;top:28px;padding-right:18px}
+.contents nav{display:grid;gap:7px;margin:22px 0}
+.contents>a{font-size:15px;color:var(--accent)}
+.catalogue{max-width:715px}
+.catalogue section+section{margin-top:46px}
+.catalogue h3{font-size:30px;line-height:1.25;margin:0;padding-bottom:12px;border-bottom:1px solid var(--ink)}
+.catalogue article{padding:18px 0 20px;border-bottom:1px solid var(--rule)}
+.catalogue h4{font:normal 23px/1.32 Georgia,'Times New Roman',serif;letter-spacing:-.012em;margin:0;text-wrap:pretty}
+.catalogue .links{margin-top:9px;gap:6px 19px;font-size:14px}
+.catalogue .links a{text-underline-offset:3px}
+.catalogue .meta{display:block;font-size:11px;margin-bottom:5px}
+@media(max-width:760px){
+  #papers{display:block;padding:32px 0 44px}
+  .contents{position:static;padding:0;margin-bottom:32px}
+  .contents h2{margin:0}
+  .contents nav{display:flex;flex-wrap:wrap;gap:7px 18px;margin:17px 0}
+  .contents nav a{text-decoration:underline;text-decoration-color:var(--rule)}
+  .catalogue h3{font-size:26px}
+  .catalogue h4{font-size:21px}
+  .catalogue .links{font-size:13px;gap:8px 11px}
+}
+@media(max-width:540px){header{flex-wrap:wrap;gap:12px}header nav{width:100%;justify-content:space-between;gap:7px}}
+@media(max-width:370px){header nav{flex-wrap:wrap;font-size:13px}.catalogue .links{font-size:13px}}
 </style>
 </head>
 <body id="top">
 <header>
 <a class="logo" href="#top"><img src="leaf.svg" width="30" height="30" alt="">Rueco</a>
-<nav aria-label="Main"><a href="#research">Research</a><a href="#about">About</a><a href="mailto:ruecogu@gmail.com">Email</a><a href="https://github.com/Ruecogu">GitHub ↗</a></nav>
+<nav aria-label="Main"><a href="#research">Research</a><a href="#papers">Papers</a><a href="#about">About</a><a href="mailto:ruecogu@gmail.com">Email</a><a href="https://github.com/Ruecogu">GitHub ↗</a></nav>
 </header>
 <main>
 <section class="hero" aria-labelledby="name">
 <div>
 <h1 id="name">Rueco</h1>
 <div class="name">Independent Researcher</div>
-<p class="bio">I study how algorithms learn when their choices determine what they get to observe. My interests include online learning, partial feedback and formal proofs in Lean 4.</p>
+<p class="bio">I study how algorithms learn when their choices determine what they get to observe. My interests include online learning, partial feedback and formal proofs in Lean 4. I also study questions in geometry, probability and combinatorics.</p>
 <a id="contact" href="mailto:ruecogu@gmail.com">ruecogu@gmail.com</a>
 </div>
 <figure>
@@ -96,11 +122,111 @@ footer{border:0;border-top:1px solid var(--rule);padding-bottom:36px}
 <div class="links"><a href="https://zenodo.org/records/25238900/files/Rueco-Leaf-Testing.pdf">Paper (PDF)</a><a href="https://doi.org/10.5281/zenodo.25238900">DOI</a><a href="https://github.com/Ruecogu/leaf-testing">Lean 4 proofs ↗</a></div>
 </article>
 </section>
+<section id="papers" aria-labelledby="papers-heading">
+<div class="contents">
+<h2 id="papers-heading">Papers</h2>
+<nav aria-label="Mathematics by subject">
+<a href="#analysis">Analysis</a>
+<a href="#geometry">Geometry</a>
+<a href="#spectral-theory">Spectral theory</a>
+<a href="#probability">Probability</a>
+<a href="#combinatorics">Combinatorics</a>
+<a href="#evolutionary-dynamics">Evolutionary dynamics</a>
+</nav>
+<a href="https://github.com/Ruecogu/mathematics">Mathematics on GitHub ↗</a>
+</div>
+<div class="catalogue">
+<section id="analysis">
+<h3>Analysis</h3>
+<article>
+<h4>A radial criterion for Becker’s quadratic form on three copies of the circle</h4>
+<div class="links"><a href="https://zenodo.org/records/25756452/files/becker.pdf">PDF</a><a href="https://doi.org/10.5281/zenodo.25756452">DOI 10.5281/zenodo.25756452</a><a href="https://github.com/Ruecogu/mathematics/tree/824c703a0a4a3ec51c231ad822f6f60f59da868e/analysis/circle-quadratic-form">GitHub ↗</a></div>
+</article>
+</section>
+<section id="geometry">
+<h3>Geometry</h3>
+<article>
+<h4>Gaussian total mean curvature of convex sets: Sharp threshold and quantitative stability</h4>
+<div class="links"><a href="https://zenodo.org/records/25756320/files/gaussian.pdf">PDF</a><a href="https://doi.org/10.5281/zenodo.25756320">DOI 10.5281/zenodo.25756320</a><a href="https://github.com/Ruecogu/mathematics/tree/824c703a0a4a3ec51c231ad822f6f60f59da868e/geometry/gaussian-total-mean-curvature">GitHub ↗</a></div>
+</article>
+<article>
+<h4>Eight directions illuminate every four-dimensional cap body</h4>
+<div class="links"><a href="https://zenodo.org/records/25756431/files/eight.pdf">PDF</a><a href="https://doi.org/10.5281/zenodo.25756431">DOI 10.5281/zenodo.25756431</a><a href="https://github.com/Ruecogu/mathematics/tree/824c703a0a4a3ec51c231ad822f6f60f59da868e/geometry/four-dimensional-cap-bodies">GitHub ↗</a></div>
+</article>
+<article>
+<h4>Illuminating unconditional cap bodies by a single plane rotation</h4>
+<div class="links"><a href="https://zenodo.org/records/25756574/files/rotation.pdf">PDF</a><a href="https://doi.org/10.5281/zenodo.25756574">DOI 10.5281/zenodo.25756574</a><a href="https://github.com/Ruecogu/mathematics/tree/824c703a0a4a3ec51c231ad822f6f60f59da868e/geometry/unconditional-cap-illumination">GitHub ↗</a></div>
+</article>
+<article>
+<h4>The expected volume of a random tetrahedron in a solid half-ball</h4>
+<div class="links"><a href="https://zenodo.org/records/25756614/files/halfball.pdf">PDF</a><a href="https://doi.org/10.5281/zenodo.25756614">DOI 10.5281/zenodo.25756614</a><a href="https://github.com/Ruecogu/mathematics/tree/824c703a0a4a3ec51c231ad822f6f60f59da868e/geometry/half-ball-tetrahedron">GitHub ↗</a></div>
+</article>
+<article>
+<h4>A dimension threshold for stochastic reversal of random simplex volumes</h4>
+<div class="links"><a href="https://zenodo.org/records/25757351/files/threshold.pdf">PDF</a><a href="https://doi.org/10.5281/zenodo.25757351">DOI 10.5281/zenodo.25757351</a><a href="https://github.com/Ruecogu/mathematics/tree/824c703a0a4a3ec51c231ad822f6f60f59da868e/geometry/random-simplex-reversal">GitHub ↗</a></div>
+</article>
+</section>
+<section id="spectral-theory">
+<h3>Spectral theory</h3>
+<article>
+<h4>Prescribed hot spots on a fixed tree</h4>
+<div class="links"><a href="https://zenodo.org/records/25756518/files/fixed.pdf">PDF</a><a href="https://doi.org/10.5281/zenodo.25756518">DOI 10.5281/zenodo.25756518</a><a href="https://github.com/Ruecogu/mathematics/tree/824c703a0a4a3ec51c231ad822f6f60f59da868e/spectral-theory/metric-tree-hot-spots/Tree">GitHub ↗</a></div>
+</article>
+<article>
+<h4>Generic uniqueness and prescribed ties of hot spots on compact metric graphs</h4>
+<div class="links"><a href="https://zenodo.org/records/25756458/files/hot-spots-standalone.pdf">PDF</a><a href="https://doi.org/10.5281/zenodo.25756458">DOI 10.5281/zenodo.25756458</a><a href="https://github.com/Ruecogu/mathematics/tree/824c703a0a4a3ec51c231ad822f6f60f59da868e/spectral-theory/metric-tree-hot-spots/Graph">GitHub ↗</a></div>
+</article>
+</section>
+<section id="probability">
+<h3>Probability</h3>
+<article>
+<h4>Survival in cones with vanishing drift: Dyadic estimates and two scales at a face</h4>
+<div class="links"><a href="https://zenodo.org/records/25756555/files/dyadic.pdf">PDF</a><a href="https://doi.org/10.5281/zenodo.25756555">DOI 10.5281/zenodo.25756555</a><a href="https://github.com/Ruecogu/mathematics/tree/824c703a0a4a3ec51c231ad822f6f60f59da868e/probability/vanishing-drift-cones">GitHub ↗</a></div>
+</article>
+<article>
+<span class="meta">Supplement · shared DOI</span>
+<h4>Infinite survival of a random walk with vanishing drift in a convex cone</h4>
+<div class="links"><a href="https://zenodo.org/records/25756555/files/survival.pdf">PDF</a><a href="https://doi.org/10.5281/zenodo.25756555">DOI 10.5281/zenodo.25756555</a><a href="https://github.com/Ruecogu/mathematics/tree/824c703a0a4a3ec51c231ad822f6f60f59da868e/probability/vanishing-drift-cones">GitHub ↗</a></div>
+</article>
+<article>
+<h4>Atoms of hitting times in reversible chains and the role of the target degree</h4>
+<div class="links"><a href="https://zenodo.org/records/25757346/files/atoms.pdf">PDF</a><a href="https://doi.org/10.5281/zenodo.25757346">DOI 10.5281/zenodo.25757346</a><a href="https://github.com/Ruecogu/mathematics/tree/824c703a0a4a3ec51c231ad822f6f60f59da868e/probability/hitting-time-atoms">GitHub ↗</a></div>
+</article>
+</section>
+<section id="combinatorics">
+<h3>Combinatorics</h3>
+<article>
+<h4>Local label reversal and cycle-Wilf equivalence</h4>
+<div class="links"><a href="https://zenodo.org/records/25756520/files/answer.pdf">PDF</a><a href="https://doi.org/10.5281/zenodo.25756520">DOI 10.5281/zenodo.25756520</a><a href="https://github.com/Ruecogu/mathematics/tree/824c703a0a4a3ec51c231ad822f6f60f59da868e/combinatorics/cycle-wilf-equivalence">GitHub ↗</a></div>
+</article>
+<article>
+<h4>Digit orders and mixtures of signed intervals</h4>
+<div class="links"><a href="https://zenodo.org/records/25756599/files/digit-orders.pdf">PDF</a><a href="https://doi.org/10.5281/zenodo.25756599">DOI 10.5281/zenodo.25756599</a><a href="https://github.com/Ruecogu/mathematics/tree/824c703a0a4a3ec51c231ad822f6f60f59da868e/Digit-orders">GitHub ↗</a></div>
+</article>
+<article>
+<h4>Sharp asymptotics for runs of log-concavity failures in trees</h4>
+<div class="links"><a href="https://zenodo.org/records/25757364/files/sharp.pdf">PDF</a><a href="https://doi.org/10.5281/zenodo.25757364">DOI 10.5281/zenodo.25757364</a><a href="https://github.com/Ruecogu/mathematics/tree/824c703a0a4a3ec51c231ad822f6f60f59da868e/combinatorics/tree-log-concavity">GitHub ↗</a></div>
+</article>
+</section>
+<section id="evolutionary-dynamics">
+<h3>Evolutionary dynamics</h3>
+<article>
+<h4>Optimal directed amplifiers for the Moran process under degree and arc constraints</h4>
+<div class="links"><a href="https://zenodo.org/records/25756603/files/directed.pdf">PDF</a><a href="https://doi.org/10.5281/zenodo.25756603">DOI 10.5281/zenodo.25756603</a><a href="https://github.com/Ruecogu/mathematics/tree/824c703a0a4a3ec51c231ad822f6f60f59da868e/evolutionary-dynamics/directed-moran-amplifiers">GitHub ↗</a></div>
+</article>
+<article>
+<h4>Sharp extinction asymptotics for the Moran process on megastars</h4>
+<div class="links"><a href="https://zenodo.org/records/25757342/files/megastars.pdf">PDF</a><a href="https://doi.org/10.5281/zenodo.25757342">DOI 10.5281/zenodo.25757342</a><a href="https://github.com/Ruecogu/mathematics/tree/824c703a0a4a3ec51c231ad822f6f60f59da868e/evolutionary-dynamics/moran-megastars">GitHub ↗</a></div>
+</article>
+</section>
+</div>
+</section>
 <section id="about" aria-labelledby="background">
 <h2 id="background">About</h2>
 <article>
 <p>I work independently on learning theory. My interest in partial feedback began with a question prompted by early stopping experiments. If a run ends early, how can we tell whether continuing would have changed the outcome?</p>
 <p>That question led me to apple tasting, where a learner’s prediction determines whether it sees the correct answer. In <em>Leaf Testing</em>, I found myself asking exactly when a decision is made. Once the learner has chosen the last marked position needed for a successful path, the label it is about to see can no longer affect that choice. That is where the proof stops the path.</p>
+</article>
 </section>
 </main>
 <footer><span>Rueco</span><a href="#top">Back to top ↑</a></footer>
